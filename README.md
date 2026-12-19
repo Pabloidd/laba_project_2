@@ -1,6 +1,6 @@
 # laba_project_2
 
-REST-сервис на Spring Boot, JPA и PostgreSQL: отзывы (`/reviews`) и товары (`/products`), с фильтрами и связью отзыв → товар. Ниже скрины запросов из Postman.
+REST-сервис на Spring Boot, JPA и PostgreSQL: отзывы (`/reviews`) и товары (`/products`), с фильтрами и связью отзыв → товар. Схему создают миграции Flyway в `main/src/main/resources/db/migration`. Hibernate только проверяет, что сущности совпадают с таблицами. Ниже скрины запросов из Postman.
 
 ![1](docs/screenshots/1.png)
 
